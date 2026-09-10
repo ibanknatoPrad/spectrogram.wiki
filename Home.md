@@ -1,5 +1,9 @@
 [Welcome to the spectrogram wiki!](https://github.com/ibanknatoPrad/spectrogram/wiki/Home/)
 
+https://ibanknatoprad.github.io/spectrogram/
+
+https://ibanknatoprad.github.io/spectrogram/index2.html
+
 # actually not working
 
 ## Chromatone Spectrogram
